@@ -23,7 +23,7 @@ To use hearing test data to design an intelligent system that automatically adju
 
 * Try to explore ways to make quality hearing AIDS more accessible and avoid economic constraints on technology accessibility for people with hearing impairments.
 
-### Dataset example
+### Dataset example:
 
 [Hearing Test Classification Problem](https://www.kaggle.com/datasets/prasenjitsharma/hearing-test-classification-problem)
 
