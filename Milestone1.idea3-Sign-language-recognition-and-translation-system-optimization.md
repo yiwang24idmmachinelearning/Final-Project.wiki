@@ -11,7 +11,7 @@ To develop or improve data-based sign language recognition and real-time transla
 
 * Think about the diversity of sign language data and how to provide equitable support to users of different languages globally.
 
-##Dataset examples:
+### Dataset examples:
 
 [ASL Alphabets](https://www.kaggle.com/datasets/aishikai/asl-alphabets)
 
