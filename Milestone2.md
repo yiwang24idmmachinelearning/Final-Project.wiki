@@ -16,10 +16,4 @@ Use these images to train a classifier for the words or letters. Design a model 
 
 Dataset examples:
 
-[ASL Alphabets](https://www.kaggle.com/datasets/aishikai/asl-alphabets)
-
-[Hand Gestures Dataset](https://www.kaggle.com/datasets/adhoppin/hand-gestures-dataset)
-
 [SIGN LANGUAGE DATASET](https://www.kaggle.com/datasets/nikhilgawai/sign-language-dataset)
-
-[Sign Language Hand Gesture Recognition](https://www.kaggle.com/datasets/gauravduttakiit/sign-language-hand-gesture-recognition)
